@@ -1,0 +1,33 @@
+# 1) Bestandsaufnahme: analysiert das Repo, schlägt Hooks/Skills/MCP vor (offizieller Marketplace)
+/plugin install claude-code-setup@claude-plugins-official
+
+# 2) GENAU EIN Workflow-Paket wählen
+#    Gewählt: Matt Pococks Skills. Diese liegen schon über install.sh in ~/.claude/skills.
+#    Als selbst-aktualisierendes Plugin stattdessen (nicht beides, sonst doppelt):
+# /plugin install mattpocock-skills@claude-plugins-official
+#    Danach einmal pro Repo: /setup-matt-pocock-skills
+
+# 3) Review und Sicherheit
+/plugin install code-review@claude-plugins-official
+/plugin install security-guidance@claude-plugins-official
+
+# 4) Pflege von CLAUDE.md, Hooks und eigenen Skills
+/plugin install claude-md-management@claude-plugins-official
+/plugin install hookify@claude-plugins-official
+/plugin install skill-creator@claude-plugins-official
+
+# 5) Code-Intelligenz und aktuelle Doku (nur passend zur eigenen Sprache;
+#    Namen laut marketplace.json – vorher unter /plugin > Discover prüfen)
+/plugin install typescript-lsp@claude-plugins-official   # oder pyright-lsp, gopls-lsp, rust-analyzer-lsp
+/plugin install context7@claude-plugins-official
+
+# 6) Optional: Office-Dokumente (docx, pdf, pptx, xlsx)
+/plugin marketplace add anthropics/skills
+/plugin install document-skills@anthropic-agent-skills
+
+# 7) Optional: Tonbis AI-Garage-Inhalte durchsuchbar machen (kostenlos, ohne Key)
+claude plugin marketplace add tonbistudio/aigarage-plugin
+claude plugin install aigarage@aigarage
+
+# 8) Optional: Tonbis Wiki-Vorlage als Projektstart für Wissenssammlungen
+git clone https://github.com/tonbistudio/llm-wiki.git mein-wiki
