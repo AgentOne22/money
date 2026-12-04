@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]
+  },
+  "hooks": {
+    "Notification": [
+      { "hooks": [ { "type": "command",
+        "command": "notify-send 'Claude Code' 'Claude wartet auf dich' 2>/dev/null || osascript -e 'display notification \"Claude wartet auf dich\" with title \"Claude Code\"'" } ] }
+    ],
+    "SessionStart": [
+      { "matcher": "compact",
+        "hooks": [ { "type": "command",
+          "command": "echo 'Nach Kompaktierung: Antworte auf Deutsch. Fertig nur mit Befehl und Ergebnis. Vor Destruktivem oder Sichtbarem fragen.'" } ] }
+    ]
+  }
+}
