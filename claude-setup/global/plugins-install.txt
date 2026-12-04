@@ -2,10 +2,10 @@
 /plugin install claude-code-setup@claude-plugins-official
 
 # 2) GENAU EIN Workflow-Paket wählen
-/plugin install superpowers@claude-plugins-official
-#    ODER (Alternative, nicht zusätzlich):
-# /plugin marketplace add addyosmani/agent-skills
-# /plugin install agent-skills@addy-agent-skills
+#    Gewählt: Matt Pococks Skills. Diese liegen schon über install.sh in ~/.claude/skills.
+#    Als selbst-aktualisierendes Plugin stattdessen (nicht beides, sonst doppelt):
+# /plugin install mattpocock-skills@claude-plugins-official
+#    Danach einmal pro Repo: /setup-matt-pocock-skills
 
 # 3) Review und Sicherheit
 /plugin install code-review@claude-plugins-official

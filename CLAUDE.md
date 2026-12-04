@@ -31,11 +31,29 @@
 - Datenschutz ist Kernversprechen: keine Tracker, keine Finanzdaten an Dritte, keine erfundenen Zahlen.
 
 ## Skills in diesem Repo (`.claude/skills/`)
-- `erst-planen`: bei neuen Features oder unklaren größeren Aufgaben
-- `systematisch-debuggen`: bei Bugs, Fehlern, fehlschlagenden Tests
-- `fertig-pruefen`: bevor du Arbeit als erledigt meldest, committest oder pushst
-- `lektion-merken`: wenn der Nutzer dich korrigiert, damit der Fehler nicht wiederkommt
+Matt Pococks Skills (mattpocock/skills, MIT) sind der Standard-Workflow. `/ask-matt` sagt dir, welcher Skill passt.
+- Vor Features: `/grill-with-docs` (Interview, schärft Begriffe, pflegt `GLOSSARY.md` und ADRs), danach `/to-spec`, `/to-tickets`, `/implement`
+- Bauen: `tdd` (rot → grün → refactor, eine vertikale Scheibe nach der anderen)
+- Bugs: `diagnosing-bugs` (erst eine Schleife bauen, die rot wird, dann die Ursache)
+- Review: `code-review`; Architektur: `/improve-codebase-architecture`
+- Nach einer Sitzung: `/retro`; Kontext übergeben: `/handoff`
+- Eigene Skills: `fertig-pruefen` (Beleg vor „fertig“), `lektion-merken` (Korrektur → Regel in dieser Datei)
+
+## Agent skills
+
+### Issue tracker
+
+Issues und Specs liegen als lokale Markdown-Dateien unter `.scratch/` und nicht auf GitHub. Siehe `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Die fünf Standard-Rollen (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) werden als `Status:`-Zeile gesetzt. Siehe `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` und `docs/adr/` im Repo-Root. Siehe `docs/agents/domain.md`.
 
 ## Lektionen (aus Korrekturen – jede Zeile ist ein Fehler, der nicht wieder passieren soll)
 - „Claude besser machen“ heißt: Konfiguration wirklich einbauen (CLAUDE.md, Skills, Hooks, Memory). Ein Bericht oder PR allein reicht nicht.
 - Bei Recherche-Aufträgen die Ergebnisse direkt umsetzen, wenn das Ziel eine Verbesserung ist, statt nur zusammenzufassen.
+- Keine PRs anlegen, beobachten oder erwähnen, außer der Nutzer verlangt es. Den Branch pushen reicht.

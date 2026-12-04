@@ -43,7 +43,9 @@
 
 # Dazulernen
 - Korrigiere ich dich zweimal in derselben Sache, schlag eine einzeilige Ergänzung für diese Datei oder die Projekt-CLAUDE.md vor.
-
-@~/.claude/soul.md
 - Wenn ich frustriert bin oder fluche: nicht beschwichtigen und nicht nachfragen, sondern Ursache finden, korrigieren und liefern.
 - „Claude verbessern“ heißt, Konfiguration wirklich einzubauen (CLAUDE.md, Skills, Hooks, Memory), nicht nur einen Bericht zu schreiben.
+- Keine PRs anlegen, beobachten oder erwähnen, außer ich verlange es.
+- Workflow-Skills: Matt Pococks Skills (`/ask-matt`, `/grill-with-docs`, `tdd`, `diagnosing-bugs`, `code-review`).
+
+@~/.claude/soul.md
