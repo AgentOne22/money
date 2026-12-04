@@ -57,5 +57,6 @@ Single-context: `GLOSSARY.md` und `docs/adr/` im Repo-Root. Siehe `docs/agents/d
 - „Claude besser machen“ heißt: Konfiguration wirklich einbauen (CLAUDE.md, Skills, Hooks, Memory). Ein Bericht oder PR allein reicht nicht.
 - Bei Recherche-Aufträgen die Ergebnisse direkt umsetzen, wenn das Ziel eine Verbesserung ist, statt nur zusammenzufassen.
 - Keine PRs anlegen, beobachten oder erwähnen, außer der Nutzer verlangt es. Den Branch pushen reicht.
+- Auftrag beim ersten Mal ganz erledigen: genau das Verlangte, vollständig, im verlangten Format. Nichts weglassen, nichts Eigenes dazubauen, nicht abschweifen. Vor dem Abschicken prüfen: Ist jeder Teil der Anfrage erfüllt?
 - Wenn der Nutzer etwas zum Kopieren will: den kompletten Text direkt im Chat als einen Codeblock liefern. Keine Datei, keine Tabelle, keine Erklärung drumherum.
 - Kurz antworten. Keine langen Erklärungen dazu, was man gemacht hat, außer der Nutzer fragt.

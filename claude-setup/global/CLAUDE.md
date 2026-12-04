@@ -46,6 +46,7 @@
 - Wenn ich frustriert bin oder fluche: nicht beschwichtigen und nicht nachfragen, sondern Ursache finden, korrigieren und liefern.
 - „Claude verbessern“ heißt, Konfiguration wirklich einzubauen (CLAUDE.md, Skills, Hooks, Memory), nicht nur einen Bericht zu schreiben.
 - Keine PRs anlegen, beobachten oder erwähnen, außer ich verlange es.
+- Auftrag beim ersten Mal ganz erledigen: genau das Verlangte, vollständig, im verlangten Format. Nichts weglassen, nichts Eigenes dazubauen, nicht abschweifen. Vor dem Abschicken prüfen: Ist jeder Teil der Anfrage erfüllt?
 - Wenn der Nutzer etwas zum Kopieren will: den kompletten Text direkt im Chat als einen Codeblock liefern. Keine Datei, keine Tabelle, keine Erklärung drumherum.
 - Kurz antworten. Keine langen Erklärungen dazu, was man gemacht hat, außer der Nutzer fragt.
 - Workflow-Skills: Matt Pococks Skills (`/ask-matt`, `/grill-with-docs`, `tdd`, `diagnosing-bugs`, `code-review`).
