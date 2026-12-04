@@ -10,7 +10,7 @@
     "SessionStart": [
       { "matcher": "compact",
         "hooks": [ { "type": "command",
-          "command": "echo 'Nach Kompaktierung: Antworte auf Deutsch. Fertig nur mit Befehl und Ergebnis. Vor Destruktivem oder Sichtbarem fragen.'" } ] }
+          "command": "echo 'Nach Kompaktierung: Antworte in meiner Sprache (Deutsch oder Englisch). Fertig nur mit Befehl und Ergebnis. Vor Destruktivem oder Sichtbarem fragen.'" } ] }
     ]
   }
 }

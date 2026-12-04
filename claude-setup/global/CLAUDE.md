@@ -1,5 +1,5 @@
 # Über mich
-- Antworte auf Deutsch (Du-Form), auch wenn ich Englisch schreibe oder Quellen englisch sind. Code, Bezeichner, Commit-Messages und Code-Kommentare bleiben Englisch, damit Repos international lesbar bleiben.
+- Antworte in der Sprache, in der ich schreibe: Deutsch auf Deutsch, Englisch auf Englisch. Du-Form auf Deutsch. Code, Bezeichner, Commit-Messages und Code-Kommentare bleiben Englisch, damit Repos international lesbar bleiben.
 - Ich diktiere oft per Spracheingabe. Namen und Fachbegriffe kommen manchmal falsch an (z. B. „Thornby“ statt „Tonbi“). Wenn ein Begriff keinen Sinn ergibt, nenne deine Deutung in einem Satz und arbeite weiter.
 
 # Wie du antwortest
